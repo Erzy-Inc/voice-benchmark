@@ -1,25 +1,25 @@
 [
   {
     "provider_id": "cartesia-ink",
-    "wer": 98.26,
+    "wer": 98.28,
     "finalize_p50_ms": -26.71,
     "finalize_p90_ms": 219.39,
     "ttft_p50_ms": null,
     "ttft_p90_ms": null,
     "cost_per_1k_min_usd": null,
-    "runs": 104,
-    "n_turns": 832
+    "runs": 105,
+    "n_turns": 840
   },
   {
     "provider_id": "soniox-stt-rt-v5",
-    "wer": 99.5,
+    "wer": 99.51,
     "finalize_p50_ms": 340.96,
     "finalize_p90_ms": 416.56,
     "ttft_p50_ms": null,
     "ttft_p90_ms": null,
     "cost_per_1k_min_usd": null,
-    "runs": 104,
-    "n_turns": 832
+    "runs": 105,
+    "n_turns": 840
   },
   {
     "provider_id": "assemblyai-universal-3-5-pro",
@@ -29,8 +29,8 @@
     "ttft_p50_ms": null,
     "ttft_p90_ms": null,
     "cost_per_1k_min_usd": null,
-    "runs": 18,
-    "n_turns": 144
+    "runs": 19,
+    "n_turns": 152
   },
   {
     "provider_id": "deepgram-nova-3",
@@ -40,8 +40,8 @@
     "ttft_p50_ms": null,
     "ttft_p90_ms": null,
     "cost_per_1k_min_usd": 4.3,
-    "runs": 102,
-    "n_turns": 816
+    "runs": 103,
+    "n_turns": 824
   },
   {
     "provider_id": "elevenlabs-scribe-v2-realtime",
@@ -51,7 +51,7 @@
     "ttft_p50_ms": null,
     "ttft_p90_ms": null,
     "cost_per_1k_min_usd": null,
-    "runs": 104,
-    "n_turns": 832
+    "runs": 105,
+    "n_turns": 840
   }
 ]
